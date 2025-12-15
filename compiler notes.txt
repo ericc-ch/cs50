@@ -1,0 +1,4 @@
+compiler notes
+
+                                  because cs50.h is in lib dir
+clang -std=c11 -Wall -Wextra -Werror -Ilib lib/cs50.c dir/file.c
